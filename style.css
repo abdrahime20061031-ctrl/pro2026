@@ -1,0 +1,66 @@
+*{
+    margin: 0px;
+    background: blue;
+    height: 10%;
+}
+body{
+    background-color:white;
+    color: white;
+    
+}
+
+.algo{
+    background:#1e1e1e;
+    color: aliceblue;
+    margin:0px;
+    height: 295px;
+    align-items: center;
+    margin-bottom: 5px;
+    display: flex;
+}  
+input{
+    width: 230px;
+    background:#2a2a2a;
+    color: #ffffff;
+    height: 150px;
+    text-align: center;
+    font-size: 26px;
+    border-radius: 10px;
+}
+button{
+    width: 150px;
+    height: 150px;
+    font-size: 26px;
+    border-radius: 8px;
+}
+#cal{
+    background: green;
+    color: white;
+    padding: 10px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+#moy{
+    background: rgb(57, 87, 11);
+    padding: 70px;
+    color: #f0f0f0;
+    font-size: 26px;
+
+}
+#moj{
+    background: rgb(57, 87, 11);
+    padding: 70px;
+    font-size: 26px;
+
+}
+#mon{
+    background: rgb(57, 87, 11);
+    padding: 70px;
+    font-size: 26px;
+
+}
+#abderahim{ 
+  font-size: 50px;
+  
+  
+}
+
